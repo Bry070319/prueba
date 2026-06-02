@@ -1,0 +1,1 @@
+const API_URL = "https://kokos-talk-api.onrender.com";
